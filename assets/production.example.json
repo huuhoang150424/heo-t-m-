@@ -1,0 +1,200 @@
+{
+ "title": "Tôi Tìm Hiểu Cách Một Xe Bánh Mì Vỉa Hè Kiếm Tiền",
+ "slug": "demo-xe-banh-mi",
+ "chapters": [
+  {
+   "id": 1,
+   "title": "Xe bánh mì kiếm tiền như thế nào?"
+  },
+  {
+   "id": 2,
+   "title": "Giá vốn một ổ bánh mì"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S001",
+   "ch": 1,
+   "type": "photo",
+   "icon": "🥖",
+   "label": "Xe bánh mì vỉa hè",
+   "caption": "Một ổ bánh mì 20.000đ",
+   "vo": "Một ổ bánh mì vỉa hè giá hai mươi nghìn đồng. Nhưng người bán thực sự giữ lại được bao nhiêu?",
+   "prompt": "A Vietnamese banh mi street cart on a busy Saigon sidewalk in the early morning, baguettes stacked in a glass display case, a vendor preparing a sandwich, motorbikes passing",
+   "tag": "bánh mì vỉa hè"
+  },
+  {
+   "id": "S002",
+   "ch": 1,
+   "type": "stat",
+   "icon": "🥖",
+   "label": "Mỗi sáng bán được khoảng",
+   "value": 250,
+   "unit": " ổ",
+   "sub": "từ 5h30 đến 10h sáng",
+   "caption": "250 ổ mỗi sáng",
+   "vo": "Một xe đông khách có thể bán khoảng 250 ổ chỉ trong một buổi sáng."
+  },
+  {
+   "id": "S003",
+   "ch": 2,
+   "type": "chapter",
+   "title": "Giá vốn một ổ bánh mì"
+  },
+  {
+   "id": "S004",
+   "ch": 2,
+   "type": "items",
+   "title": "Trong một ổ bánh mì",
+   "items": [
+    {
+     "icon": "🥖",
+     "label": "Vỏ bánh",
+     "value": "3.500đ"
+    },
+    {
+     "icon": "🥩",
+     "label": "Thịt, chả",
+     "value": "5.000đ"
+    },
+    {
+     "icon": "🥒",
+     "label": "Rau, dưa",
+     "value": "800đ"
+    },
+    {
+     "icon": "🥫",
+     "label": "Pate, sốt",
+     "value": "1.200đ"
+    }
+   ],
+   "caption": "Giá vốn khoảng 10.500đ",
+   "vo": "Vỏ bánh khoảng 3.500 đồng, thịt chả 5.000, rau dưa 800, còn pate và nước sốt thêm 1.200 nữa."
+  },
+  {
+   "id": "S005",
+   "ch": 2,
+   "type": "bars",
+   "title": "Chi phí mỗi ổ",
+   "unit": "đ",
+   "bars": [
+    {
+     "label": "Thịt, chả",
+     "value": 5000
+    },
+    {
+     "label": "Vỏ bánh",
+     "value": 3500
+    },
+    {
+     "label": "Pate, sốt",
+     "value": 1200
+    },
+    {
+     "label": "Rau, dưa",
+     "value": 800
+    }
+   ],
+   "vo": "Nhìn vào cơ cấu chi phí, thịt chả chiếm gần một nửa, tiếp theo là vỏ bánh."
+  },
+  {
+   "id": "S006",
+   "ch": 2,
+   "type": "equation",
+   "terms": [
+    {
+     "label": "Giá bán",
+     "value": "20.000đ",
+     "icon": "💵"
+    },
+    {
+     "op": "−"
+    },
+    {
+     "label": "Giá vốn",
+     "value": "10.500đ",
+     "icon": "🧾"
+    },
+    {
+     "op": "="
+    },
+    {
+     "label": "Lãi gộp",
+     "value": "9.500đ",
+     "icon": "💰",
+     "hl": true
+    }
+   ],
+   "caption": "Lãi gộp 9.500đ mỗi ổ",
+   "vo": "Lấy giá bán trừ giá vốn, mỗi ổ còn lại khoảng 9.500 đồng lãi gộp."
+  },
+  {
+   "id": "S007",
+   "ch": 2,
+   "type": "compare",
+   "left": {
+    "icon": "🛵",
+    "title": "Xe vỉa hè",
+    "lines": [
+     "Không thuê mặt bằng",
+     "Bán 4 tiếng",
+     "Dễ bị dẹp"
+    ]
+   },
+   "right": {
+    "icon": "🏪",
+    "title": "Tiệm cố định",
+    "lines": [
+     "Thuê 8–15 triệu",
+     "Bán cả ngày",
+     "Ổn định hơn"
+    ]
+   },
+   "vo": "So với một tiệm cố định, xe vỉa hè không mất tiền thuê mặt bằng nhưng lại dễ bị dẹp."
+  },
+  {
+   "id": "S008",
+   "ch": 2,
+   "type": "list",
+   "title": "Rủi ro ít ai để ý",
+   "items": [
+    "Giá thịt tăng theo mùa",
+    "Trời mưa vắng khách",
+    "Bánh ế cuối buổi"
+   ],
+   "vo": "Nhưng có ba rủi ro ít ai để ý: giá thịt tăng theo mùa, trời mưa vắng khách, và bánh ế cuối buổi."
+  },
+  {
+   "id": "S009",
+   "ch": 2,
+   "type": "talk",
+   "bubble": "Lãi gộp cao chưa chắc đã giàu!",
+   "vo": "Lãi gộp cao chưa chắc đã giàu. Phần tiếp theo mình sẽ tính chi phí cố định."
+  }
+ ],
+ "image_style": "photo",
+ "pronounce": {},
+ "sources": [
+  "<Tên bài viết – trang – link> (ví dụ, thay bằng nguồn thật)"
+ ],
+ "youtube": {
+  "titles": [
+   "Tôi Tìm Hiểu Cách Một Xe Bánh Mì Vỉa Hè Kiếm Tiền",
+   "Xe Bánh Mì 20K Một Ổ Thực Sự Lãi Bao Nhiêu?"
+  ],
+  "thumb_text": [
+   "XE BÁNH MÌ",
+   "LÃI BAO NHIÊU?"
+  ],
+  "thumb_badge": "20K/Ổ",
+  "thumb_image": "S001",
+  "description": "Một ổ bánh mì 20.000đ thì người bán giữ lại được bao nhiêu? Cùng bóc tách giá vốn, doanh thu và rủi ro của một xe bánh mì vỉa hè.",
+  "tags": [
+   "kinh doanh",
+   "mô hình kinh doanh",
+   "bánh mì",
+   "khởi nghiệp",
+   "tài chính cá nhân"
+  ]
+ }
+}
